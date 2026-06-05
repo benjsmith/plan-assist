@@ -32,8 +32,14 @@ working tree on a `mv`, and the journal was the only recovery path. So you appen
 
 ## Install
 
-Clone into a project's skills directory (per-project) or your user skills
-directory (global):
+Easiest — with the [`skills`](https://www.npmjs.com/package/skills) installer:
+
+```bash
+npx skills add benjsmith/plan-assist
+```
+
+Or clone manually into a project's skills directory (per-project) or your user
+skills directory (global):
 
 ```bash
 # per-project
